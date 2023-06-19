@@ -1,1 +1,1 @@
-Details of research papers goes here
+For latest research papers and publications, visit the [DePaul DICE](https://dice.cs.depaul.edu/publications.html) website.
