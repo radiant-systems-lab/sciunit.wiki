@@ -170,4 +170,19 @@ A command line utility to create, manage, and share sciunits. A sciunit is a lig
 `--version` show program's version number and exit
 `-h`, `--help` show help message and exit
 
-### Commands
+### COMMANDS
+
+* `sciunit create` <name>
+
+  Create a new Sciunit container under ~/sciunit/<name> and open it. If the directory already exists, exit with an error.
+
+* `sciunit open` <name>|<token#>|<path to sciunit.zip>
+
+  Open the sciunit under ~/sciunit/<name> or designated by a token# obtained from `sciunit copy`, or one in a zipped Sciunit package by extracting it to a temporary directory.
+
+
+
+## SEE ALSO
+HydroShare: [https://www.hydroshare.org/](https://www.hydroshare.org/)
+Figshare: [https://figshare.com/](https://figshare.com/)
+Globus: [https://www.globus.org/](https://www.globus.org/)
