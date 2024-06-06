@@ -17,6 +17,12 @@ In the following per-distro instructions, if you see a command-line in the form 
 
 it merely means that you will need the aforementioned binary path in `PATH` before proceeding; normally you should adjust it according to your login shell and write it to a shell configuration such as `~/.profile`.
 
+## Ubuntu 22.04
+    sudo apt update
+    sudo apt install python3-dev python3-pip
+    pip3 install --upgrade pip
+    pip3 install --user sciunit2 --break-system-packages
+
 ## Ubuntu 20.04
     sudo apt update
     sudo apt install python3-dev python3-pip
