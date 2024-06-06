@@ -1,22 +1,23 @@
-Sciunit is a command-line tool that answers the call for a reusable research object that containerizes and stores applications simply and efficiently, facilitates sharing and collaboration, and eases the task of executing, understanding, and building on shared work. Following are the requirements to install Sciunit
+Sciunit is a command-line tool to create reusable research objects which containerize and store applications in a simple and efficient manner. It facilitates sharing and collaboration and eases the task of execution, understanding, and building on shared work. 
+
+Following are the requirements to install Sciunit:
 * pip>=20.x
 * glibc>=2.17
 * python3.x with headers and compiler
 
-Ensure that `~/.local/bin` is in your PATH environment variable, and then, run:
-
-    pip3 install --user sciunit2
-
-Add `--upgrade` to the command line arguments to upgrade an existing Sciunit installation.
-Verify the installation with:
-    sciunit --version
-
-In the following per-distro instructions, if you see a command-line in the form of
+Ensure that `~/.local/bin` is in your PATH environment variable. You can add it as follows:
 
     export PATH=~/.local/bin:$PATH
 
-it merely means that you will need the aforementioned binary path in `PATH` before proceeding; normally you should adjust it according to your login shell and write it to a shell configuration such as `~/.profile`.
+You should adjust the above instruction according to your login shell and may write it to a shell configuration file such as `~/.profile`.
 
+If you have an existing Sciunit installation, you can upgrade it by adding `--upgrade` to the command line arguments. 
+
+After installation, verify using this command which should give you the installation version number:
+
+    sciunit --version
+
+Here are the instructions for installing Sciunit for different operating system distributions.
 ## Ubuntu 22.04
     sudo apt update
     sudo apt install python3-dev python3-pip
@@ -45,12 +46,10 @@ it merely means that you will need the aforementioned binary path in `PATH` befo
     sudo apt update
     sudo apt install python3-dev python3-pip
     pip3 install --upgrade pip
-    export PATH=~/.local/bin:$PATH
     pip3 install --user sciunit2
 
 ## Arch Linux
     sudo pacman -S python3-pip
-    export PATH=~/.local/bin:$PATH
     pip3 install --user sciunit2
 
 ## Fedora 26
@@ -70,14 +69,12 @@ it merely means that you will need the aforementioned binary path in `PATH` befo
 ## DEBIAN 9
     sudo apt update
     sudo apt install python3-dev python3-pip
-    export PATH=~/.local/bin:$PATH
     pip3 install --user sciunit2
 
 ## DEBIAN 8
     sudo apt update
     sudo apt install python3-dev python3-pip
     pip3 install --user -U pip
-    export PATH=~/.local/bin:$PATH
     pip3 install --user sciunit2
 
 ## OpenSUSE 42
@@ -85,13 +82,10 @@ Note that OpenSUSE defaults user-binary path to ~/bin rather than ~/.local/bin, 
     
     sudo zypper install python3-pip python3-devel gcc
     pip3 install --user -U pip
-    export PATH=~/.local/bin:$PATH
     pip3 install --user sciunit2
 
 ## Install with Anaconda
-You can install Sciunit with the help of Python package management platform [Anaconda](https://web.archive.org/web/20230323084741/https://www.anaconda.com/), following the [official installation instructions](https://web.archive.org/web/20230323084741/https://docs.anaconda.com/anaconda/install/). After successful installation, create a virtual environment and run the following command:
-
-    pip3 install --user sciunit2
+You can install Sciunit with the help of Python package management platform [Anaconda](https://web.archive.org/web/20230323084741/https://www.anaconda.com/), following the [official installation instructions](https://web.archive.org/web/20230323084741/https://docs.anaconda.com/anaconda/install/). After successful installation, create a virtual environment and run one of the commands given above for your operating system:
 
 ## Build from Source
 Instructions for [custom build](https://github.com/depaul-dice/sciunit/blob/master/docs/build.md) of Sciunit is available in our GitHub repository. You may want to check it out if you are running on a system that is not supported by the binary distribution.
