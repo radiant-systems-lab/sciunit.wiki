@@ -17,6 +17,8 @@ After installation, verify using this command which should give you the installa
 
     sciunit --version
 
+Sciunit can be installed as a Linux command-line tool from [here](https://pypi.org/project/sciunit2/).
+
 Here are the instructions for installing Sciunit for different operating system distributions.
 ## Ubuntu 22.04
     sudo apt update
@@ -89,3 +91,40 @@ You can install Sciunit with the help of Python package management platform [Ana
 
 ## Build from Source
 Instructions for [custom build](https://github.com/depaul-dice/sciunit/blob/master/docs/build.md) of Sciunit is available in our GitHub repository. You may want to check it out if you are running on a system that is not supported by the binary distribution.
+
+## Post-install
+
+Execute
+
+
+    sciunit post-install
+
+as a normal user to add command-line completion support for
+**Sciunit** to your login shell.  When running this or any other
+sciunit command, if your environment is not listed in the
+`Installing`_ section, or you missed some prerequisites before
+issuing ``pip``, you may observe the following error:
+
+    ImportError: No module named _bsddb
+
+Fortunately, there are more than one ways to fulfill this dependency.
+Try to find and install a package often named "python-bsddb" or
+"python-bsddb3" with your system package manager.  In Anaconda,
+you will need a port called "bsddb."
+
+To make the command-line completion work, if you are a **bash** users,
+make sure that you have the "bash-completion" package installed on your
+system.  If you are a **tcsh** user, make sure that you have
+``source ~/.complete`` in *~/.cshrc* or *~/.tcshrc* as suggested by
+the stock `completion script
+<https://github.com/tcsh-org/tcsh/blob/master/complete.tcsh>`_.
+
+
+## Using
+
+Checkout our [documentation](https://github.com/depaul-dice/sciunit/wiki/Documentation) and manpage.
+The manpage is available as
+
+    man sciunit
+
+after a successful installation.
