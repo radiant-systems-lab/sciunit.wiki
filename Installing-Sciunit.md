@@ -86,6 +86,15 @@ Note that OpenSUSE defaults user-binary path to ~/bin rather than ~/.local/bin, 
     pip3 install --user -U pip
     pip3 install --user sciunit2
 
+## WSL
+This was tested using Ubuntu 22.04. If using another distribution, you need to follow the instructions for that distribution. 
+
+    sudo apt update
+    sudo apt install python3-dev python3-pip
+    pip3 install --upgrade pip
+    pip3 install --user sciunit2 --break-system-packages
+
+
 ## Install with Anaconda
 You can install Sciunit with the help of Python package management platform [Anaconda](https://web.archive.org/web/20230323084741/https://www.anaconda.com/), following the [official installation instructions](https://web.archive.org/web/20230323084741/https://docs.anaconda.com/anaconda/install/). After successful installation, create a virtual environment and run one of the commands given above for your operating system:
 
