@@ -1,1 +1,1 @@
-For latest research papers and publications, visit the [DePaul DICE](https://dice.cs.depaul.edu/publications.html) website.
+For latest research papers and publications, visit the [Radian Systems Lab](https://radiant-systems-lab.github.io) website.
