@@ -20,6 +20,11 @@ After installation, verify using this command which should give you the installa
 Sciunit can be installed as a Linux command-line tool from [here](https://pypi.org/project/sciunit2/).
 
 Here are the instructions for installing Sciunit for different operating system distributions.
+## Ubuntu 24.04
+    sudo apt update
+    sudo apt install python3-dev python3-pip
+    pip3 install --user sciunit2 --break-system-packages
+
 ## Ubuntu 22.04
     sudo apt update
     sudo apt install python3-dev python3-pip
@@ -38,52 +43,35 @@ Here are the instructions for installing Sciunit for different operating system 
     pip3 install --upgrade pip
     pip3 install --user sciunit2
 
-## Ubuntu 16.04
-    sudo apt update
-    sudo apt install python3-dev python3-pip
-    pip3 install --upgrade pip
-    pip3 install --user sciunit2
-
-## Ubuntu 14.04
-    sudo apt update
-    sudo apt install python3-dev python3-pip
-    pip3 install --upgrade pip
-    pip3 install --user sciunit2
-
 ## Arch Linux
     sudo pacman -S python3-pip
     pip3 install --user sciunit2
 
-## Fedora 26
-    sudo dnf install python3-pip python3-devel gcc redhat-rpm-config
+## Fedora 42
+    sudo dnf install python3-pip python3-devel gcc
     pip3 install --user sciunit2
 
-## CentOS 7
-    sudo yum install -y epel-release
-    sudo yum install python3-pip python-devel gcc
+## CentOS 8
+    sudo dnf install python3-pip python-devel gcc
     pip3 install --user sciunit2
 
-## RHEL 7
-    sudo yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
-    sudo yum install python3-pip python-devel gcc
+## RHEL 9
+    sudo dnf install python3-pip python-devel gcc
+    pip3 install --upgrade pip
     pip3 install --user sciunit2
 
-## DEBIAN 9
-    sudo apt update
-    sudo apt install python3-dev python3-pip
+## RHEL 8
+    sudo dnf install python3-pip python-devel gcc
+    pip3 install --upgrade 
     pip3 install --user sciunit2
 
-## DEBIAN 8
-    sudo apt update
-    sudo apt install python3-dev python3-pip
-    pip3 install --user -U pip
+## DEBIAN 13
     pip3 install --user sciunit2
 
-## OpenSUSE 42
-Note that OpenSUSE defaults user-binary path to ~/bin rather than ~/.local/bin, so you may want to symlink one to the other.
-    
-    sudo zypper install python3-pip python3-devel gcc
-    pip3 install --user -U pip
+## DEBIAN 12
+    pip3 install --user sciunit2
+
+## DEBIAN 11
     pip3 install --user sciunit2
 
 ## WSL
@@ -94,6 +82,15 @@ This was tested using Ubuntu 22.04. If using another distribution, you need to f
     pip3 install --upgrade pip
     pip3 install --user sciunit2 --break-system-packages
 
+The following operating systems may work but are not tested for compatibility.
+* Ubuntu 16.04
+* Ubuntu 14.04
+* Fedora 26
+* CentOS 7
+* RHEL 7
+* OpenSUSE 42
+* DEBIAN 9
+* DEBIAN 9
 
 ## Install with Anaconda
 You can install Sciunit with the help of Python package management platform [Anaconda](https://web.archive.org/web/20230323084741/https://www.anaconda.com/), following the [official installation instructions](https://web.archive.org/web/20230323084741/https://docs.anaconda.com/anaconda/install/). After successful installation, create a virtual environment and run one of the commands given above for your operating system:
